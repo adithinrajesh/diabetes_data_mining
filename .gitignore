@@ -1,0 +1,7 @@
+.ipynb_checkpoints/
+__pycache__/
+CDC Diabetes Dataset.csv
+association_rules.csv
+*.joblib
+*.pkl
+.DS_Store
